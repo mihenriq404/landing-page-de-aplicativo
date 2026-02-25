@@ -26,6 +26,10 @@
     );
 
     --btn-color: var(--surface-color);
+
+    -webkit-background-clip: initial;
+    background-clip: initial;
+    color: var(--btn-color);
 }
 
     
@@ -68,4 +72,16 @@
     color: transparent;
 }
 
+@media (width >= 80em) {
+    
+    .btn-md{
+        padding: .75rem 1.5rem;
+        font-size: var(--fs-base);
+    }
+
+    .btn-lg{
+        padding: 1rem 2rem;
+        font-size: 1.125rem;
+    }
+}
  
